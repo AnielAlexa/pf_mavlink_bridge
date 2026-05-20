@@ -1,0 +1,45 @@
+# ── colcon / ament build artifacts ─────────────────────────────────
+build/
+install/
+log/
+.colcon/
+
+# ── CMake / Make ──────────────────────────────────────────────────
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.o
+*.obj
+*.so
+*.so.*
+*.a
+*.dylib
+
+# ── Editor / IDE ──────────────────────────────────────────────────
+.vscode/
+.idea/
+.cache/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ── Python helpers (if any) ───────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# ── ROS2 runtime / bags ───────────────────────────────────────────
+*.bag
+*.mcap
+*.db3
+*.active
+*.zstd
+
+# ── Local-only ─────────────────────────────────────────────────────
+*.log
+core
+core.*

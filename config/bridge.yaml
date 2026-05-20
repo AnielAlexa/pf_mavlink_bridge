@@ -1,0 +1,9 @@
+pf_mavlink_bridge:
+  ros__parameters:
+    device: "/dev/ttyUSB0"
+    baudrate: 230400
+    sysid: 1
+    compid: 197       # MAV_COMP_ID_VISUAL_INERTIAL_ODOMETRY
+    debug: false
+    send_home: true   # also send SET_HOME_POSITION (#243) using origin lat/lon/alt
+    frame_rotation_deg: 0.0     # PF now outputs true ENU (vio_yaw_offset_deg=0 in pf_config); no de-rotation needed
